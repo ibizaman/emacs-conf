@@ -11,6 +11,8 @@
 
 ;;; Org
 
+(use-package esup :ensure t)
+
 (use-package org
   :ensure t
   :init
